@@ -43,3 +43,20 @@ body.ui #bar,body.ui #sl{transform:none}
 #toc a small{display:block;color:var(--mut);font-size:12px;margin-top:2px}
 #shade{position:fixed;inset:0;z-index:35;background:rgba(0,0,0,.35);display:none}#shade.on{display:block}
 #ld{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:var(--mut);z-index:50;background:var(--bg)}
+
+#flow{-webkit-user-select:text;user-select:text}
+#flow mark.hl{background:rgba(250,204,21,.38);color:inherit;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone;cursor:pointer}
+#flow mark.hl.has{border-bottom:2px solid var(--ac)}
+:root[data-theme=dark] #flow mark.hl,:root[data-theme=black] #flow mark.hl{background:rgba(250,204,21,.26)}
+#fab{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 46px);transform:translateX(-50%) translateY(14px);opacity:0;pointer-events:none;z-index:25;display:flex;gap:4px;background:var(--ui);border:1px solid var(--bd);border-radius:14px;padding:4px;box-shadow:0 6px 24px rgba(0,0,0,.22);transition:opacity .15s,transform .15s}
+#fab.on{opacity:1;pointer-events:auto;transform:translateX(-50%)}
+#fab button{border:0;background:none;color:var(--fg);font:600 14px system-ui;padding:11px 14px;border-radius:10px;cursor:pointer}#fab button:active{background:var(--bd)}
+#nq{font-size:14px;line-height:1.4;color:var(--mut);border-left:3px solid var(--ac);padding:2px 0 2px 10px;margin:2px 0 12px;max-height:120px;overflow:auto}
+#nta{display:block;width:100%;min-height:110px;resize:vertical;border:1px solid var(--bd);background:var(--bg);color:var(--fg);border-radius:10px;padding:10px;font:16px/1.4 system-ui;margin-bottom:12px}
+#nsv{background:var(--ac);color:#fff;border-color:var(--ac)}
+#nl .pt{font:600 11px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--ac);margin:18px 0 2px}
+#nl .nt{padding:12px 4px;border-bottom:1px solid var(--bd);cursor:pointer}
+#nl .q{font-size:13px;line-height:1.4;color:var(--mut);border-left:3px solid var(--ac);padding-left:8px}
+#nl .x{margin:8px 0 2px;font-size:15px;line-height:1.45;white-space:pre-wrap}
+#nl .m{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--mut);margin-top:2px}#nl .m .ib{font-size:13px;padding:6px 8px;color:var(--ac)}
+#nl .em{color:var(--mut);padding:24px 0;text-align:center;font-size:14px}
